@@ -11,6 +11,7 @@
     "verify": "node src/server/health-checker.js",
     "build": "npx tsc",
     "test:unit": "VITE_CONFIG_NATIVE_IGNORE_WARNING=true vitest run",
+    "test:related": "VITE_CONFIG_NATIVE_IGNORE_WARNING=true vitest related --run",
     "test:tier": "npx tsx --test tests/tier*.test.ts",
     "test:all": "npm run test:unit && npm run test:tier",
     "test": "npm run test:all"
