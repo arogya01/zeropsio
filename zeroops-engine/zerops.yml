@@ -4,7 +4,6 @@ zerops:
     build:
       base: nodejs@22
       buildCommands:
-        - npm ci
         - npm run build:web
         - npm ci --omit=dev
         # The demo's "Deploy for real" shells out to zcli, and the nodejs@22
