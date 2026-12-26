@@ -179,3 +179,13 @@ We disclose this so judges and readers can tell **product AI** (prompt → code)
 ## In one sentence
 
 **Zeroperable turns a prompt or template into a multi-service layout, provisions it on Zerops with your token via `zcli`, audits health, and returns the live URL when the platform has one.**
+
+## Focused test runs
+
+During local iteration, pass one or more source paths from this directory to Vitest.
+
+```sh
+npm run test:related -- src/synthesizer/private-net.ts
+```
+
+Vitest follows static imports to select suites. Dynamic imports, files read at runtime, and tier tests can fall outside that graph. Run `npm test` before merging. For a single test file, use `npm run test:unit -- tests/private-net.test.ts`.
